@@ -10,7 +10,7 @@ The following block diagram describes the flow sensing subsystem I was responsib
 
 ## In the context of the project
 
-This block diagram proved effective in designing the PCB as well as troubleshooting in later steps. When designing the board, I referred to this board to ensure that I was connecting the right things to the pin header. When we were having some trouble with the code, I used the diagram to verify that the code was using the right pins was allocated in both the design and block diagram. 
+This block diagram proved effective in designing the PCB as well as troubleshooting in later steps. When designing the board, I referred to this board to ensure that I was connecting the right things to the pin header. When we were having some trouble with the code, I used the diagram to verify that the code was using the right pins was allocated in both the design and block diagram. This design also helped me to see how I needed an analog input to read the output of the OP AMP. 
 
 
 
