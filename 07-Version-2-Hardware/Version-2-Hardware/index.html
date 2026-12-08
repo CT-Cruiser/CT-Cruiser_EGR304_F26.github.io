@@ -26,7 +26,7 @@
 
     
       
-        <title>Version 2 Hardware - EGR 304 Data Sheet Template</title>
+        <title>Second Itertion Considerations - EGR 304 Data Sheet Template</title>
       
     
     
@@ -89,6 +89,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#second-itertion-considerations" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -120,7 +125,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Version 2 Hardware
+              Second Itertion Considerations
             
           </span>
         </div>
@@ -797,16 +802,90 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Second Itertion Considerations
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
   <span class="md-ellipsis">
-    Version 2 Hardware
+    Second Itertion Considerations
   </span>
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#elaboration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Elaboration
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Elaboration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sensor-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sensor selection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#board-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Board Design
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Code
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -939,6 +1018,58 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#elaboration" class="md-nav__link">
+    <span class="md-ellipsis">
+      Elaboration
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Elaboration">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sensor-selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Sensor selection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#board-design" class="md-nav__link">
+    <span class="md-ellipsis">
+      Board Design
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#code" class="md-nav__link">
+    <span class="md-ellipsis">
+      Code
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -961,7 +1092,20 @@
   
 
 
-  <h1>Version 2 Hardware</h1>
+<h1 id="second-itertion-considerations">Second Itertion Considerations</h1>
+<p>While the hardware of my design worked quite well, there's a few things that could be improved had I more time. Such things include: </p>
+<ol>
+<li>Sensor selection</li>
+<li>Board design</li>
+<li>Code</li>
+</ol>
+<h2 id="elaboration">Elaboration</h2>
+<h3 id="sensor-selection">Sensor selection</h3>
+<p>I think that implementing an actual hall effect flow sensor in addition to the photoresistor would make it more effective in detecting the flow of liquid. </p>
+<h3 id="board-design">Board Design</h3>
+<p>The size of this board was a little ungainly, and could very easily be slimmed down. I could've also used SMD components to make much more compact. This would make it easier to package in a device such as one on a kitchen countertop. </p>
+<h3 id="code">Code</h3>
+<p>There were only two states given to the master board: flowing and not flowing. With the addition of a hall effect flow sensor, I could track flow rate to make sure its within an acceptible range and send out more states to the master board based on these assesements. For example, if the flow is too low, it could signify a jam and the master board could take according action. </p>
 
 
 
@@ -969,7 +1113,8 @@
 
 
 
-
+  
+  
 
 
 
